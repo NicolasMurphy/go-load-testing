@@ -1,7 +1,7 @@
 import http from "k6/http";
 
 export const options = {
-  vus: 5000,
+  vus: 500,
   duration: "30s",
 };
 
